@@ -1,0 +1,5 @@
+:HL["/towerhill-site/_next/static/chunks/3prp9tbgop6wc.css","style"]
+:HL["/towerhill-site/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/towerhill-site/_next/static/media/bricolage_latin-s.p.1rpa4hul3gyzd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"nfRO6YWPORFGfEK8lQV2I","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

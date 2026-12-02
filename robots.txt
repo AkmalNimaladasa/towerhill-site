@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://akmalnimaladasa.github.io/towerhill-site/
+Sitemap: https://akmalnimaladasa.github.io/towerhill-site/sitemap.xml

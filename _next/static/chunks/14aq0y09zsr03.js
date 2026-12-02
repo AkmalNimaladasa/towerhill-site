@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,17087,t=>{"use strict";var e=t.i(71645),c=t.i(75679);t.s(["TrackView",0,function({event:t,params:i}){return(0,e.useEffect)(()=>{(0,c.H)(t,i)},[]),null}])}]);
