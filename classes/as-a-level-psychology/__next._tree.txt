@@ -1,7 +1,7 @@
-:HL["/towerhill-site/_next/static/chunks/3prp9tbgop6wc.css","style"]
+:HL["/towerhill-site/_next/static/chunks/3t8um8wgnka0m.css","style"]
 :HL["/towerhill-site/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/towerhill-site/_next/static/media/bricolage_latin-s.p.1rpa4hul3gyzd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/towerhill-site/_next/static/media/archivo_latin-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"as-a-level-psychology","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"classes","h":131136,"c":"$Q2"}]]
-0:{"b":"nfRO6YWPORFGfEK8lQV2I","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"pNeXl2kVe6nF_QGhtRBAr","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
